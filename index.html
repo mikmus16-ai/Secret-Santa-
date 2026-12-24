@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#087b39">
+
+    <title>Secret Santa | Yeni il sürprizi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Christmas Lights -->
+    <div class="lights">
+        <div class="light-wire"></div>
+        <div class="bulbs">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+
+    <!-- Snow -->
+    <div id="snow-container"></div>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            <svg viewBox="0 0 50 50" class="logo-icon">
+                <path d="M7 21 L25 12 L43 21 V43 H7 Z" fill="#e51d32" />
+                <path d="M7 21 L25 31 L43 21" fill="none" stroke="white" stroke-width="2" />
+                <path d="M25 12 C15 5 20 0 26 5 C32 9 29 12 25 12" fill="white" />
+                <path d="M25 21 V43 M7 21 H43" stroke="#ffd45c" stroke-width="3" />
+            </svg>
+
+            <span>Secret <b>Santa</b></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Menyunu aç">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links">
+            <a href="#home">Əsas səhifə</a>
+            <a href="#gift">Hədiyyə</a>
+            <a href="#unwrap">Sürpriz</a>
+            <a href="#wishes">Təbrik</a>
+            <a href="#memories">Xatirələr</a>
+            <a href="#countdown">Geri sayım</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+
+            <div class="tree tree-left">🎄</div>
+            <div class="tree tree-right">🎄</div>
+
+            <div class="hero-content">
+
+                <span class="eyebrow">✨ Gizli bir sürpriz səni gözləyir</span>
+
+                <h1>
+                    Bayramın sehri
+                    <span>başlayır!</span>
+                </h1>
+
+                <p>
+                    İlin ən gözəl vaxtında sənin üçün
+                    hazırlanmış kiçik bir sürpriz...
+                </p>
+
+                <a href="#gift" class="main-btn">
+                    <span>🎁</span> Sürprizi kəşf et
+                </a>
+
+                <a href="#gift" class="scroll-down">↓</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- GIFT -->
+        <section id="gift" class="section gift-section">
+
+            <div class="section-heading">
+                <span>🎁 Xüsusi olaraq sənin üçün</span>
+                <h2>Gizli sürpriz</h2>
+                <p>Bu hədiyyənin özünəməxsus bir hekayəsi var.</p>
+            </div>
+
+            <div class="gift-card">
+
+                <div class="gift-image">
+                    <img src="images/gift.png" alt="Black Noir hədiyyəsi">
+                </div>
+
+                <div class="gift-info">
+                    <span class="gift-label">Sənin Yeni il hədiyyən</span>
+
+                    <h3>Black Noir</h3>
+
+                    <p>
+                        Zəriflik, fərqlilik və özünəməxsusluq.
+                        Bu Yeni ildə sənə təqdim olunan
+                        xüsusi bir seçim.
+                    </p>
+
+                    <a href="#unwrap" class="outline-btn">
+                        Sürprizə keç →
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UNWRAP -->
+        <section id="unwrap" class="section unwrap-section">
+
+            <div class="section-heading">
+                <span>✨ Həyəcanlı an</span>
+                <h2>Sirr açılır...</h2>
+                <p>Görəsən, bu qutunun içində nə var?</p>
+            </div>
+
+            <div class="gift-animation">
+
+                <div class="gift-box" id="giftBox">
+
+                    <div class="gift-lid">
+                        <div class="ribbon"></div>
+                        <div class="bow">🎀</div>
+                    </div>
+
+                    <div class="gift-body">
+                        <div class="ribbon ribbon-body"></div>
+                    </div>
+
+                </div>
+
+                <div class="gift-message" id="giftMessage">
+                    <h3 style="margin-top: -230px; font-size: 16px;">🎉Əsl sürpriz qutunun içində deyil... </h3>
+                    <h3 style="font-size: 16px;">Kağızların arasında gizlənib. Diqqətlə bax!</h3>
+                </div>
+
+            </div>
+
+            <button class="main-btn open-gift-btn" id="openGift">
+                🎁 Qutunu aç
+            </button>
+
+        </section>
+
+
+        <!-- WISHES -->
+        <section id="wishes" class="section wishes-section">
+
+            <div class="section-heading">
+                <span>❤️ Səmimi sözlər</span>
+                <h2>Ürəkdən gələn arzular</h2>
+            </div>
+
+            <div class="wish-card">
+
+                <div class="wish-decoration">❄</div>
+
+                <p>
+                    Yeni ilin sənə bol sevinc, möhkəm sağlamlıq,
+                    xoşbəxtlik və gözəl anlar gətirməsini arzulayıram.
+                    Hər yeni günün əvvəlkindən daha gözəl olsun!
+                </p>
+
+                <span>Sevgi ilə ❤️</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMORIES -->
+        <section id="memories" class="section memories-section">
+
+            <div class="section-heading">
+                <span>📸 Unudulmaz anlar</span>
+                <h2>Zamanın gözəl anları</h2>
+                <p>Hər xatirə özlüyündə kiçik bir xəzinədir.</p>
+            </div>
+
+            <div class="memory-gallery">
+
+                <div class="memory-card">
+                    <img src="images/memory1.jpg" alt="Xatirə 1">
+                    <span>Gözəl anlar ✨</span>
+                </div>
+
+                <div class="memory-card">
+                    <img src="images/memory2.jpg" alt="Xatirə 2">
+                    <span>Unudulmaz günlər ❤️</span>
+                </div>
+
+                <div class="memory-card">
+                    <img src="images/memory3.jpg" alt="Xatirə 3">
+                    <span>Birlikdə xatirələr 🎄</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COUNTDOWN -->
+        <section id="countdown" class="section countdown-section">
+
+            <div class="section-heading">
+                <span>⏳ Yeni ilə doğru</span>
+                <h2>Sehrli ana qalan vaxt</h2>
+                <p>Yeni ilin gəlişinə birlikdə geri sayaq!</p>
+            </div>
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <p>Gün</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <p>Saat</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <p>Dəqiqə</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <p>Saniyə</p>
+                </div>
+
+            </div>
+
+            <p class="countdown-end" id="countdownEnd"></p>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <section id="final" class="final-section">
+
+            <div class="final-content">
+
+                <span class="final-star">✦</span>
+
+                <h2>Bayramın mübarək!</h2>
+
+                <p>
+                    Bu sayt sənə təqdim etdiyim kiçik
+                    bir Yeni il hədiyyəsidir.
+                </p>
+
+                <h3>Həmişə xoşbəxt ol! ❤️</h3>
+
+                <div class="final-decoration">🎄 🎁 🎄</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Secret Santa © 2026</p>
+        <span>Sevgi ilə hazırlanıb ❤️</span>
+    </footer>
+    <audio id="bgMusic" loop>
+        <source src="gr0za-christmas-christmas-music-639246.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicToggle" class="music-btn">
+        🎵 Musiqini başlat
+    </button>
+    <p id="giftMessage" class="gift-message"></p>
+    
+</body>
+
+</html>
