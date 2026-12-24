@@ -478,7 +478,7 @@ section[id] {
 }
 
 .gift-box.open .gift-lid {
-    transform: translate(25px,-105px) rotate(15deg);
+    transform: translate(25px,-155px) rotate(15deg);
 }
 
 .gift-message {
